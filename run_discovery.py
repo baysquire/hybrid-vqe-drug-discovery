@@ -18,4 +18,4 @@ def plot_energy_convergence(history, save_path="results/quantum_optimization.png
 
 if __name__ == "__main__":
     history = train_hybrid_pipeline(epochs=100)
-    plot_energy_convergence(history)  
+    plot_energy_convergence(history)   
