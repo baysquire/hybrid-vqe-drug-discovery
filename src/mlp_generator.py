@@ -22,4 +22,4 @@ class MolecularFeatureGenerator(nn.Module):
     def forward(self, z):
         # z is a random noise vector
         return self.net(z)
-  
+   
