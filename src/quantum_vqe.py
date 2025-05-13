@@ -29,4 +29,4 @@ def quantum_binding_evaluator(drug_features, weights):
     # 3. Measurement: Measure the Pauli-Z expectation value (representing Binding Energy)
     # Lower energy = Better binding affinity to the bacterial protein
     return qml.expval(qml.PauliZ(0) @ qml.PauliZ(1) @ qml.PauliZ(2) @ qml.PauliZ(3))
-    
+     
