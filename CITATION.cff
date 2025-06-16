@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Variational Quantum-Classical Optimization for Molecular Feature Generation"
+authors:
+  - family-names: "Sojobi"
+    given-names: "Abiodun"
+repository-code: "https://github.com/baysquire/hybrid-vqe-drug-discovery"
+license: MIT
+keywords:
+  - variational quantum eigensolver
+  - hybrid quantum-classical
+  - drug discovery
+  - molecular optimization
+  - PennyLane
+  - antimicrobial resistance
