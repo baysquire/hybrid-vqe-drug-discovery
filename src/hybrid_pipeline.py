@@ -47,4 +47,4 @@ def train_hybrid_pipeline(epochs=150):
     print(drug_candidate.detach().numpy())
     
     return history
-      
+       

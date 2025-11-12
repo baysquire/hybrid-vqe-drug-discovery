@@ -2,6 +2,3 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-
-_backup_for_rebuild/
-rebuild_git_history.ps1
