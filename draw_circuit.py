@@ -21,7 +21,7 @@ def draw_circuit():
     print("Quantum Circuit Diagram:")
     print(text_drawing)
 
-    with open('results/circuit_diagram.txt', 'w') as f:
+    with open('results/circuit_diagram.txt', 'w', encoding='utf-8') as f:
         f.write("Quantum Binding Evaluator Circuit\n")
         f.write("=" * 50 + "\n\n")
         f.write(text_drawing)
