@@ -1,6 +1,6 @@
 # Variational Quantum-Classical Optimization for Molecular Feature Generation
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19897386.svg)](https://doi.org/10.5281/zenodo.19897386)
+[![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.19897386-blue.svg)](https://doi.org/10.5281/zenodo.19897386)
 
 This repository contains a prototype hybrid quantum-classical machine learning framework. The model optimizes a continuous latent representation of a molecular state by minimizing a quantum mechanical binding energy proxy evaluated via a Variational Quantum Eigensolver (VQE).
 
@@ -52,6 +52,14 @@ The pipeline bridges a classical neural network and a parameterized quantum circ
 └───────────────────────────────────────────────────────────────┘
 ```
 
+### Quantum Circuit Diagram
+
+![4-Qubit Quantum Binding Evaluator](results/circuit_diagram.png)
+
+*The architecture includes Pauli-Y state preparation based on the classical features, a CNOT entangling ring, and Pauli-X variational rotations.*
+
+---
+
 ## Methodology
 
 ### 1. Classical Parameterization
@@ -84,6 +92,22 @@ The parameter-shift rule computes exact quantum gradients, allowing backpropagat
 | Training epochs | 150 |
 | Quantum backend | `default.qubit` (PennyLane) |
 | Target energy | -1.0 (theoretical minimum) |
+
+## Results
+
+The joint optimization successfully drives the Hamiltonian expectation value to the theoretical minimum of **-1.0** within 150 epochs, confirming that the hybrid pipeline correctly learns the optimal quantum state preparation.
+
+| Metric | Value |
+|---|---|
+| Final expectation value | **-1.0000** |
+| Theoretical minimum | -1.0 |
+| Convergence epoch | ~40 |
+
+![Quantum Optimization Convergence](results/quantum_optimization.png)
+
+*The expectation value of the proxy Hamiltonian converges rapidly to the theoretical minimum, validating the end-to-end differentiable quantum-classical pipeline.*
+
+---
 
 ## Scope and Limitations
 
