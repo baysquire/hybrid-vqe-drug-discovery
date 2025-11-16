@@ -1,5 +1,7 @@
 # Variational Quantum-Classical Optimization for Molecular Feature Generation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19897386.svg)](https://doi.org/10.5281/zenodo.19897386)
+
 This repository contains a prototype hybrid quantum-classical machine learning framework. The model optimizes a continuous latent representation of a molecular state by minimizing a quantum mechanical binding energy proxy evaluated via a Variational Quantum Eigensolver (VQE).
 
 ## Architecture
@@ -118,6 +120,8 @@ If you use this work, please cite:
   author = {Sojobi, Abiodun},
   title = {Variational Quantum-Classical Optimization for Molecular Feature Generation},
   year = {2026},
-  url = {https://github.com/baysquire/hybrid-vqe-drug-discovery}
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.19897386},
+  url = {https://doi.org/10.5281/zenodo.19897386}
 }
 ```
